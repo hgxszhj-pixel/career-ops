@@ -3,6 +3,7 @@
 ## Prerequisites
 
 - [Claude Code](https://claude.ai/code) installed and configured
+- GitHub Copilot CLI with `.github/copilot-instructions.md` support
 - Node.js 18+ (for PDF generation and utility scripts)
 - (Optional) Go 1.21+ (for the dashboard TUI)
 
@@ -42,7 +43,7 @@ Edit `portals.yml`:
 - Add companies you want to track in `tracked_companies`
 - Customize `search_queries` for your preferred job boards
 
-### 5. Start using
+### 5. Start using with Claude
 
 Open Claude Code in this directory:
 
@@ -51,6 +52,19 @@ claude
 ```
 
 Then paste a job offer URL or description. Career-ops will automatically evaluate it, generate a report, create a tailored PDF, and track it.
+
+### 6. Start using with Copilot CLI
+
+Open Copilot CLI in this directory — it reads `.github/copilot-instructions.md` automatically.
+
+Use natural language instead of slash commands:
+
+- Paste a job URL or JD text for the full auto-pipeline
+- "Scan my portals for new jobs"
+- "Generate a tailored PDF for this role"
+- "Help me fill this application form"
+
+See [docs/COPILOT_CLI.md](docs/COPILOT_CLI.md) for the Copilot CLI-specific flow.
 
 ## Available Commands
 
@@ -63,6 +77,7 @@ Then paste a job offer URL or description. Career-ops will automatically evaluat
 | Batch evaluate | `/career-ops batch` |
 | Check tracker status | `/career-ops tracker` |
 | Fill application form | `/career-ops apply` |
+| Copilot CLI setup | `docs/COPILOT_CLI.md` |
 
 ## Verify Setup
 

@@ -42,7 +42,8 @@ These files contain system logic, scripts, templates, and instructions that impr
 | `modes/tracker.md` | Tracker instructions |
 | `modes/training.md` | Training evaluation instructions |
 | `modes/de/*` | German language modes |
-| `CLAUDE.md` | Agent instructions |
+| `CLAUDE.md` | Claude Code instructions |
+| `.github/copilot-instructions.md` | Copilot CLI instructions |
 | `*.mjs` | Utility scripts |
 | `batch/batch-prompt.md` | Batch worker prompt |
 | `batch/batch-runner.sh` | Batch orchestrator |
