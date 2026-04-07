@@ -2,9 +2,10 @@
 
 **[:gb: English](#what-is-this)** | **[:es: Español](#es-versión-en-español)**
 
-> AI-powered job search pipeline built on Claude Code. Evaluate offers, generate tailored CVs, scan portals, and track everything -- powered by AI agents.
+> AI-powered job search pipeline for Claude Code and Copilot CLI. Evaluate offers, generate tailored CVs, scan portals, and track everything with the same file-based workflow.
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-000?style=flat&logo=anthropic&logoColor=white)
+![Copilot CLI](https://img.shields.io/badge/Copilot_CLI-000?style=flat&logo=github&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
@@ -18,7 +19,7 @@
 
 ## What Is This
 
-Career-Ops turns Claude Code into a full job search command center. Instead of manually tracking applications in a spreadsheet, you get an AI-powered pipeline that:
+Career-Ops turns Claude Code or Copilot CLI into a full job search command center. Instead of manually tracking applications in a spreadsheet, you get an AI-powered pipeline that:
 
 - **Evaluates offers** with a structured A-F scoring system (10 weighted dimensions)
 - **Generates tailored PDFs** -- ATS-optimized CVs customized per job description
@@ -28,7 +29,7 @@ Career-Ops turns Claude Code into a full job search command center. Instead of m
 
 > **Important: This is NOT a spray-and-pray tool.** Career-ops is a filter -- it helps you find the few offers worth your time out of hundreds. The system strongly recommends against applying to anything scoring below 4.0/5. Your time is valuable, and so is the recruiter's. Always review before submitting.
 
-Career-ops is agentic: Claude Code navigates career pages with Playwright, evaluates fit by reasoning about your CV vs the job description (not keyword matching), and adapts your resume per listing.
+Career-ops is agentic: Claude Code or Copilot CLI navigates career pages with Playwright, evaluates fit by reasoning about your CV vs the job description (not keyword matching), and adapts your resume per listing.
 
 > **Heads up: the first evaluations won't be great.** The system doesn't know you yet. Feed it context -- your CV, your career story, your proof points, your preferences, what you're good at, what you want to avoid. The more you nurture it, the better it gets. Think of it as onboarding a new recruiter: the first week they need to learn about you, then they become invaluable.
 
@@ -80,9 +81,22 @@ claude   # Open Claude Code in this directory
 # Paste a job URL or run /career-ops
 ```
 
-> **The system is designed to be customized by Claude itself.** Modes, archetypes, scoring weights, negotiation scripts -- just ask Claude to change them. It reads the same files it uses, so it knows exactly what to edit.
+### Copilot CLI quick start
 
-See [docs/SETUP.md](docs/SETUP.md) for the full setup guide.
+Open Copilot CLI in this directory — it reads `.github/copilot-instructions.md` automatically.
+
+Use natural language instead of slash commands:
+
+- Paste a job URL or JD text for the full auto-pipeline
+- "Scan my portals for new jobs"
+- "Generate a tailored PDF for this role"
+- "Help me fill this application form"
+
+See [docs/COPILOT_CLI.md](docs/COPILOT_CLI.md) for the full Copilot CLI guide.
+
+> **The system is designed to be customized by the agent itself.** Modes, archetypes, scoring weights, negotiation scripts, and portal targeting are meant to be adapted in the checked-in user-layer files.
+
+See [docs/SETUP.md](docs/SETUP.md) for the full setup guide and [docs/COPILOT_CLI.md](docs/COPILOT_CLI.md) for the Copilot CLI-specific flow.
 
 ## Usage
 
