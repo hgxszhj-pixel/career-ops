@@ -128,7 +128,7 @@ Copilot CLI uses different tool names than Claude Code. When mode files referenc
 | `Write` | `create` / `edit` | Reports, tracker, HTML for PDF |
 | `Edit` | `edit` | Update existing files |
 | `Bash` | `bash` | Run Node scripts (`node generate-pdf.mjs`) |
-| `Agent()` | `task(agent_type="general-purpose", mode="background")` | Parallel evaluation, scanning |
+| `claude -p` (pipe workers) | `task(agent_type="general-purpose", mode="background")` | Parallel evaluation, scanning |
 
 ### Browser interaction
 
